@@ -1,0 +1,52 @@
+@font-face {
+    font-family: "Pompiere";
+    src: url("Pompiere-Regular.ttf");
+    
+    
+}
+   
+
+.title {
+    color: green;
+}
+
+.spanex   {
+      
+    color:crimson;
+    border:dashed;
+    border-width: small;
+    padding:1px;
+   
+    
+    
+}
+
+.spanex2   {
+    color:darkgreen;
+    width:100px;
+    height:200px;
+    overflow:hidden;
+    border: 2px dotted;
+    margin:3px auto;
+    padding:1px;
+    text-align-last: left;
+    opacity:1;
+    font-size: medium;
+    position: relative;
+    top: -400px;
+    left: 0;
+    right: 30;
+}
+
+h1 {
+    font-family: "Pompiere";
+}
+
+.footer {
+    position: relative;
+    top: -200px;
+}
+
+    
+    
+    
